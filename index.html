@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d20">
+  <meta name="description" content="ANHDEPZAI AI CHAT - Trợ lý AI trực tuyến">
+  <title>ANHDEPZAI AI CHAT</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><div class="brand-mark">A</div><div><b>ANHDEPZAI</b><small>AI CHAT</small></div></div>
+      <button class="new-chat" id="newChat">＋ Cuộc trò chuyện mới</button>
+      <div class="side-label">LỊCH SỬ</div>
+      <div class="history" id="history"></div>
+      <div class="sidebar-bottom"><span class="status-dot"></span> AI SYSTEM <span class="online">ONLINE</span></div>
+    </aside>
+    <main class="main">
+      <header class="topbar">
+        <button class="icon-btn mobile-menu" id="menuBtn" aria-label="Mở menu">☰</button>
+        <div class="top-title"><span class="live-dot"></span> ANHDEPZAI <span>AI CHAT</span></div>
+        <button class="icon-btn" id="themeBtn" aria-label="Đổi giao diện">☼</button>
+      </header>
+      <section class="chat-area" id="chatArea">
+        <div class="welcome" id="welcome">
+          <div class="hero-orb"><span>A</span><i></i></div>
+          <div class="eyebrow">YOUR AI ASSISTANT</div>
+          <h1>Xin chào!<br><span>Tôi có thể giúp gì?</span></h1>
+          <p>Trò chuyện, học tập, viết nội dung và khám phá ý tưởng cùng ANHDEPZAI AI.</p>
+          <div class="suggestions">
+            <button class="suggestion" data-prompt="Giải thích trí tuệ nhân tạo là gì bằng cách dễ hiểu.">✦ Giải thích kiến thức</button>
+            <button class="suggestion" data-prompt="Viết một trang HTML giới thiệu bản thân hiện đại.">⌘ Viết code HTML</button>
+            <button class="suggestion" data-prompt="Gợi ý một kế hoạch học tập hiệu quả trong tuần.">◷ Lập kế hoạch học tập</button>
+            <button class="suggestion" data-prompt="Đưa ra 5 ý tưởng sáng tạo cho website cá nhân.">◇ Sáng tạo ý tưởng</button>
+          </div>
+        </div>
+        <div class="messages" id="messages" aria-live="polite"></div>
+      </section>
+      <footer class="composer-wrap">
+        <form class="composer" id="chatForm">
+          <textarea id="messageInput" rows="1" placeholder="Nhập tin nhắn của bạn..." aria-label="Tin nhắn"></textarea>
+          <button class="send-btn" id="sendBtn" type="submit" aria-label="Gửi tin nhắn">➤</button>
+        </form>
+        <div class="disclaimer">ANHDEPZAI AI có thể mắc lỗi. Hãy kiểm tra thông tin quan trọng.</div>
+      </footer>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
